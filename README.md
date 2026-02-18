@@ -50,7 +50,7 @@ These steps ensure clean and comparable data for modeling.
 
 ##  Distribution by Island
 
-![Pie](images/pie_island.png)
+![Pie](images/disttrib.png)
 
 **Interpretation:**  
 Almost half of the penguins originate from Biscoe Island, while Dream Island represents a secondary habitat. Torgersen contributes a smaller share of observations, indicating possible sampling imbalance across regions.
@@ -59,7 +59,7 @@ Almost half of the penguins originate from Biscoe Island, while Dream Island rep
 
 ##  Body Mass Distribution
 
-![Histogram](images/hist_mass.png)
+![Histogram](images/densitate_masa.png)
 
 **Interpretation:**  
 Most penguins cluster in a mid-range body mass interval (around 3300–4000g). The relatively compact distribution suggests predictable biological structure within species groups.
@@ -68,7 +68,7 @@ Most penguins cluster in a mid-range body mass interval (around 3300–4000g). T
 
 ##  Beak Length vs Beak Depth (by Species)
 
-![Scatter](images/scatter_beak.png)
+![Scatter](images/lungimeCioc.png)
 
 **Interpretation:**  
 Species form distinct clusters in feature space:
@@ -82,7 +82,7 @@ This visual separation supports the learnability of species-related patterns.
 
 ##  Correlation Heatmap
 
-![Heatmap](images/heatmap_corr.png)
+![Heatmap](images/heatmap.png)
 
 **Interpretation:**  
 A strong positive correlation exists between body mass and flipper length.  
