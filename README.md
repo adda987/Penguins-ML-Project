@@ -6,7 +6,7 @@ The objective is to understand species characteristics and evaluate how well phy
 
 ---
 
-## 📊 Dataset Overview
+##  Dataset Overview
 
 The dataset contains **344 observations** collected from three islands in Antarctica:
 
